@@ -7,8 +7,7 @@ import { Box, Paper,Typography,  TextField, Button, Table, TableBody, TableCell,
 import EditIcon from "@mui/icons-material/Edit";
 import DeleteIcon from "@mui/icons-material/Delete";
 import { FaRupeeSign } from "react-icons/fa";
-
-const API = "http://localhost:5000/addProduct";
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 
 const AdminDashboard = () => {
   const [products, setProducts] = useState([]);
@@ -19,7 +18,7 @@ const AdminDashboard = () => {
 
   const fetchProducts = async () => {
     try {
-      const res = await axios.get(API);
+      const res = await axios.get(`${API_URL}/addProduct`);
       setProducts(res.data);
       setError("");
     } catch (err) {
@@ -39,7 +38,7 @@ const AdminDashboard = () => {
 
     if (confirmDelete) {
       try {
-        await axios.delete(`${API}/${id}`);
+        await axios.delete(`${API_URL}/addProduct/${id}`);
         alert("Product deleted successfully!");
         fetchProducts();
       } catch (err) {

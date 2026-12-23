@@ -10,6 +10,7 @@ import {
 
 import { useNavigate } from "react-router-dom";
 import "./Home.css";
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 
 const Home = () => {
 
@@ -30,7 +31,7 @@ const Home = () => {
     // Fetch Products
     useEffect(() => {
 
-        axios.get("http://localhost:5000/addProduct")
+        axios.get(`${API_URL}/addProduct`)
 
             .then((res) => {
                 setProducts(res.data);

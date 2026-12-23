@@ -28,6 +28,8 @@ import ShoppingCartOutlinedIcon from "@mui/icons-material/ShoppingCartOutlined";
 
 import "./Shop.css";
 
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
+
 const Shop = () => {
 
     const [products, setProducts] = useState([]);
@@ -47,7 +49,7 @@ const Shop = () => {
 
     useEffect(() => {
 
-        axios.get("http://localhost:5000/addProduct")
+        axios.get(`${API_URL}/addProduct`)
             .then((res) => {
                 setProducts(res.data);
                 setError("");

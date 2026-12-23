@@ -4,6 +4,8 @@ import axios from "axios"
 import TextField from '@mui/material/TextField';
 import Button from '@mui/material/Button';
 import './AddProduct.css'
+
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 const AddProduct=()=>{
     const location = useLocation();
     const navigate = useNavigate();
@@ -69,12 +71,12 @@ const AddProduct=()=>{
         console.log(Product)
     }
     const handleSubmit=()=>{
-       axios.post('http://localhost:5000/addProduct',Product)
+       axios.post(`${API_URL}/addProduct`,Product)
        clearForm();
        navigate("/admin");
     }
     const handleUpdate=async()=>{
-        await axios.put(`http://localhost:5000/addProduct/${id}`,Product)
+        await axios.put(`${API_URL}/addProduct/${id}`,Product)
         clearForm();
         navigate("/admin")
     }

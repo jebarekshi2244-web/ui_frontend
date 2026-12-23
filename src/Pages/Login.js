@@ -11,6 +11,7 @@ import {
 } from "react-icons/fi";
 
 import "./Login.css";
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 
 function Login() {
 
@@ -26,7 +27,7 @@ function Login() {
 
         try {
             const response = await axios.post(
-                "http://localhost:5000/login",
+                `${API_URL}/login`,
                 {
                     email: email.trim(),
                     password

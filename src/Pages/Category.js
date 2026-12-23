@@ -3,6 +3,7 @@ import React, { useState, useEffect } from "react";
 import axios from "axios";
 import "./Category.css";
 
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 const Category = () => {
 
     const [categories, setCategories] = useState([]);
@@ -11,7 +12,7 @@ const Category = () => {
 
     useEffect(() => {
 
-        axios.get("http://localhost:5000/addProduct")
+        axios.get(`${API_URL}/addProduct`)
             .then((res) => {
 
                 const allProducts = res.data;

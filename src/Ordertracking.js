@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 import "./Ordertracking.css";
 
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
+
 const OrderTracking = () => {
 
     const [data, setData] = useState([]);
@@ -12,9 +14,7 @@ const OrderTracking = () => {
     const fetchOrders = async () => {
         try {
 
-            const res = await axios.get(
-                "http://localhost:5000/orders"
-            );
+            const res = await axios.get(`${API_URL}/orders`);
 
             setData(res.data);
 
@@ -44,16 +44,13 @@ const OrderTracking = () => {
 
         try {
 
-            const response = await axios.delete(
-                `http://localhost:5000/orders/${id}`
-            );
+            const response = await axios.delete(`{API_URL}/orders/${id}`);
 
             if (response.status === 200) {
 
                 setData((previousData) =>
                     previousData.filter(
-                        (item) => item._id !== id
-                    )
+                        (item) => item._id !== id)
                 );
 
                 alert("Order deleted successfully!");
