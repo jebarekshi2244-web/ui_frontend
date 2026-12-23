@@ -1,0 +1,253 @@
+.shop-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 4%;
+    box-sizing: border-box;
+    background: #ffffff;
+}
+
+/* SHOP BANNER */
+
+.shop-banner {
+    width: 100%;
+    background: #f5f5f5;
+    text-align: center;
+    padding: 35px 15px;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+}
+
+/* MAIN LAYOUT */
+
+.shop-layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 30px;
+    align-items: start;
+    width: 100%;
+}
+
+/* FILTER SIDEBAR */
+
+.filter-sidebar {
+    width: 100%;
+    padding: 20px !important;
+    box-sizing: border-box;
+    border: 1px solid #eeeeee;
+    border-radius: 10px !important;
+    position: sticky;
+    top: 20px;
+}
+
+.filter-sidebar .MuiFormControlLabel-root {
+    margin: 0;
+    min-height: 32px;
+}
+
+.filter-sidebar .MuiFormControlLabel-label {
+    font-size: 13px;
+}
+
+.filter-sidebar .MuiRadio-root,
+.filter-sidebar .MuiCheckbox-root {
+    padding: 5px;
+}
+
+/* PRODUCT SECTION */
+
+.shop-products {
+    width: 100%;
+    min-width: 0;
+}
+
+/* TOOLBAR */
+
+.shop-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.toolbar-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* PRODUCT GRID */
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+}
+
+/* PRODUCT CARD */
+
+.shop-card {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    border-radius: 10px !important;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+    box-sizing: border-box;
+}
+
+.shop-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* IMAGE */
+
+.product-image-box {
+    width: 100%;
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #f5f5f5;
+}
+
+.product-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* DISCOUNT BADGE */
+
+.discount-chip {
+    position: absolute !important;
+    top: 12px;
+    left: 10px;
+    z-index: 2;
+    background: #315b40 !important;
+    color: white !important;
+}
+
+/* PRODUCT DETAILS */
+
+.shop-card-details {
+    padding: 14px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.shop-card-details .MuiTypography-subtitle1 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+/* PAGINATION */
+
+.shop-pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .shop-layout {
+        grid-template-columns: 190px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .shop-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .shop-page {
+        padding: 15px;
+    }
+
+    .shop-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-sidebar {
+        position: static;
+    }
+
+    .shop-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .product-image-box {
+        height: 170px;
+    }
+
+    .shop-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .toolbar-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+}
+
+/* SHOPPING CART ICON */
+
+.shop-card-details .MuiIconButton-root {
+    color: #000000 !important;
+    background-color: transparent !important;
+    padding: 10px;
+    margin-top: 8px;
+    align-self: flex-start;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.shop-card-details .MuiIconButton-root:hover {
+    color: #000000 !important;
+    background-color: #eeeeee !important;
+    transform: scale(1.08);
+}
+
+/* DISABLED ICON */
+
+.shop-card-details .MuiIconButton-root.Mui-disabled {
+    color: #999999 !important;
+}
+/* PRODUCT DETAILS */
+
+.shop-card-details {
+    padding: 14px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+}
+
+.shop-card-details .MuiIconButton-root {
+    align-self: flex-start;
+    margin-top: auto;
+    color: black !important;
+  
+}

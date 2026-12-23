@@ -1,0 +1,67 @@
+
+.product-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 50px;
+  min-height: 450px;
+}
+
+.details-image img {
+  width: 350px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.details-info {
+  max-width: 450px;
+}
+
+.details-info h1 {
+  font-size: 30px;
+  text-transform: capitalize;
+}
+
+.details-price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.details-price h2 {
+  color: #111;
+}
+
+.details-price del {
+  color: gray;
+  font-size: 18px;
+}
+
+.checkout-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.checkout-btn:hover {
+  background: #444;
+}
+
+@media (max-width: 768px) {
+  .product-details {
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .details-image img {
+    width: 100%;
+    height: auto;
+  }
+}
