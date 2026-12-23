@@ -4,7 +4,6 @@ import {
     FiShoppingBag,
     FiHeart,
     FiUser,
-    FiPlus,
     FiGrid 
 } from "react-icons/fi";
 
@@ -20,9 +19,9 @@ const Header = () => {
             {/* Scrolling Message */}
 
             <div className="scroll-container">
-                <marquee>
+                <p>
                     Free shipping. Easy Exchange Available. 200/-
-                </marquee>
+                </p>
             </div>
 
             {/* Header */}
