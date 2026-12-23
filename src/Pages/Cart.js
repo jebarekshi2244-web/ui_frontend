@@ -5,8 +5,7 @@ import {
     Paper,
     Typography,
     Divider,
-    Button,
-    IconButton
+    Button
 } from "@mui/material";
 
 import {
