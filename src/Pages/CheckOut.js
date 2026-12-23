@@ -2,6 +2,8 @@ import React from "react";
 import axios from "axios";
 import { useLocation, useNavigate } from "react-router-dom";
 
+
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 function CheckOut() {
 
     const location = useLocation();
@@ -73,7 +75,7 @@ function CheckOut() {
         // Send order to MongoDB
 
         axios
-            .post("http://localhost:5000/orders", orderDetails)
+            .post(`${API_URL}/orders`, orderDetails)
 
             .then((res) => {
                 navigate("/order-tracking", {
