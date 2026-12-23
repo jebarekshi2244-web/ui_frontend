@@ -44,7 +44,7 @@ const OrderTracking = () => {
 
         try {
 
-            const response = await axios.delete(`{API_URL}/orders/${id}`);
+            const response = await axios.delete(`${API_URL}/orders/${id}`);
 
             if (response.status === 200) {
 
