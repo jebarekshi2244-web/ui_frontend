@@ -18,7 +18,7 @@ function ProductDetails() {
     <div className="product-details">
 
       <div className="details-image">
-        <img src={product.image} alt={product.name} />
+        <img src={product.image} alt={product.name} referrerPolicy="no-referrer"/>
       </div>
 
       <div className="details-info">

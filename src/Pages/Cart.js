@@ -194,6 +194,7 @@ const Cart = () => {
                             <img
                                 src={item.image}
                                 alt={item.name}
+                                referrerPolicy="no-referrer"
                                 onError={(e) => {
                                     e.currentTarget.src =
                                         "https://placehold.co/150x150?text=No+Image";

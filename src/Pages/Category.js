@@ -128,6 +128,7 @@ const Category = () => {
                                 <img
                                     src={product.image}
                                     alt={product.name || product.title || "Product"}
+                                    referrerPolicy="no-referrer"
                                     onError={(e) => {
                                         e.target.src =
                                             "https://placehold.co/400x300?text=Product";

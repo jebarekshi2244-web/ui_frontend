@@ -196,6 +196,7 @@ const Home = () => {
                             <img
                                 src={i.image}
                                 alt={i.name}
+                                referrerPolicy="no-referrer"
 
                                 onError={(e) => {
 

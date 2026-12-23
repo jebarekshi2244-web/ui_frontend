@@ -459,6 +459,7 @@ const Shop = () => {
                                         <img
                                             src={i.image}
                                             alt={i.name}
+                                            referrerPolicy="no-referrer"
                                             onError={(e) => {
                                                 e.currentTarget.src =
                                                     "https://placehold.co/300x250?text=No+Image";
